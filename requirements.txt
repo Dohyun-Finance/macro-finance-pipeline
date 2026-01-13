@@ -1,0 +1,11 @@
+# 데이터 처리 및 DB 연동
+pandas
+sqlalchemy
+yfinance
+
+# 통계 및 시각화
+matplotlib
+seaborn
+
+# 기타 유틸리티
+numpy
